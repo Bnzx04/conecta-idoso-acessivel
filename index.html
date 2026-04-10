@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Idoso - Auxílio Rápido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Olá! Como posso ajudar hoje?</h1>
+    </header>
+
+    <main class="container">
+        <!-- Botão de Emergência -->
+        <button class="btn btn-emergency" onclick="falar('Chamando ajuda de emergência')">
+            🚨 SOCORRO / AJUDA
+        </button>
+
+        <!-- Botão de Remédios -->
+        <button class="btn btn-meds" onclick="falar('Hora de verificar seus remédios')">
+            💊 MEUS REMÉDIOS
+        </button>
+
+        <!-- Botão de Família -->
+        <button class="btn btn-family" onclick="falar('Ligando para sua família')">
+            📞 LIGAR PARA FILHOS
+        </button>
+
+        <!-- Botão de Lanterna/Luz -->
+        <button class="btn btn-light" onclick="falar('Ligando a lanterna')">
+            💡 LIGAR A LUZ
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
